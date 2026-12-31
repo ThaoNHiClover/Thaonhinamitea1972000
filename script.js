@@ -28,7 +28,7 @@ async function loadProducts() {
       <a href="https://wa.me/84877456311?s=t"
          target="_blank"
          style="color:#1877f2;font-size:14px;">
-        📘 Liên hệ Zalo
+        📘 Liên hệ Whatsapp
       </a>
           </div>
         </div>
