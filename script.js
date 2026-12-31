@@ -25,7 +25,7 @@ async function loadProducts() {
               🛒 Thêm vào giỏ
             </button>
              <br>
-      <a href="https://www.zalo.me/0877456311/"
+      <a href="https://wa.me/84877456311?s=t"
          target="_blank"
          style="color:#1877f2;font-size:14px;">
         📘 Liên hệ Zalo
